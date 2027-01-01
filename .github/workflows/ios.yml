@@ -1,0 +1,53 @@
+name: iOS
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  simulator:
+    runs-on: macos-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+
+      - name: Select an available iPhone simulator
+        shell: bash
+        run: |
+          set -euo pipefail
+          xcodebuild -version
+          python3 - <<'PY'
+          import json, os, subprocess
+
+          devices = json.loads(subprocess.check_output(
+              ["xcrun", "simctl", "list", "devices", "available", "--json"]
+          ))["devices"]
+          phones = []
+          for runtime, entries in devices.items():
+              if ".iOS-" not in runtime:
+                  continue
+              version = tuple(map(int, runtime.split(".iOS-")[-1].split("-")))
+              for device in entries:
+                  if version >= (16,) and device["name"].startswith("iPhone"):
+                      phones.append((version, device["name"], device["udid"]))
+          if not phones:
+              raise SystemExit("No available iPhone simulator running iOS 16 or later")
+          version, name, udid = max(phones)
+          print(name, "iOS", ".".join(map(str, version)))
+          with open(os.environ["GITHUB_ENV"], "a") as env:
+              print(f"SIMULATOR_ID={udid}", file=env)
+          PY
+
+      - name: Build and test WorkStation
+        shell: bash
+        run: |
+          set -euo pipefail
+          xcodebuild -project WorkStation.xcodeproj -scheme WorkStation \
+            -configuration Debug -destination "platform=iOS Simulator,id=$SIMULATOR_ID" \
+            -parallel-testing-enabled NO CODE_SIGNING_ALLOWED=NO build test

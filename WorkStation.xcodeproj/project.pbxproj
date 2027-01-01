@@ -1,0 +1,395 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA000000000000000000020A /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000016 /* LICENSE */;};
+		AA000000000000000000020B /* libsqlite3.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000017 /* libsqlite3.tbd */;};
+		AA0000000000000000000258 /* WorkStationApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000064 /* WorkStationApp.swift */;};
+		AA0000000000000000000259 /* AccountBrowser.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000065 /* AccountBrowser.swift */;};
+		AA000000000000000000025A /* ArchiveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000066 /* ArchiveView.swift */;};
+		AA000000000000000000025B /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000067 /* SettingsView.swift */;};
+		AA000000000000000000025C /* Archive.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000068 /* Archive.swift */;};
+		AA000000000000000000025D /* Keychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000069 /* Keychain.swift */;};
+		AA000000000000000000025E /* LocalFiles.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000006A /* LocalFiles.swift */;};
+		AA000000000000000000025F /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000006B /* Models.swift */;};
+		AA0000000000000000000260 /* StationModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000006C /* StationModel.swift */;};
+		AA0000000000000000000261 /* Sync.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000006D /* Sync.swift */;};
+		AA0000000000000000000262 /* Transport.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000006E /* Transport.swift */;};
+		AA00000000000000000002BC /* PolicyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000C8 /* PolicyTests.swift */;};
+		AA00000000000000000002BD /* SyncTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000C9 /* SyncTests.swift */;};
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AA0000000000000000000009 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA0000000000000000000003 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AA0000000000000000000001;
+			remoteInfo = WorkStation;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		AA0000000000000000000064 /* WorkStationApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkStationApp.swift; sourceTree = "<group>";};
+		AA0000000000000000000065 /* AccountBrowser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountBrowser.swift; sourceTree = "<group>";};
+		AA0000000000000000000066 /* ArchiveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchiveView.swift; sourceTree = "<group>";};
+		AA0000000000000000000067 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>";};
+		AA0000000000000000000068 /* Archive.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Archive.swift; sourceTree = "<group>";};
+		AA0000000000000000000069 /* Keychain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Keychain.swift; sourceTree = "<group>";};
+		AA000000000000000000006A /* LocalFiles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalFiles.swift; sourceTree = "<group>";};
+		AA000000000000000000006B /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>";};
+		AA000000000000000000006C /* StationModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StationModel.swift; sourceTree = "<group>";};
+		AA000000000000000000006D /* Sync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sync.swift; sourceTree = "<group>";};
+		AA000000000000000000006E /* Transport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transport.swift; sourceTree = "<group>";};
+		AA00000000000000000000C8 /* PolicyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PolicyTests.swift; sourceTree = "<group>";};
+		AA00000000000000000000C9 /* SyncTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncTests.swift; sourceTree = "<group>";};
+		AA0000000000000000000016 /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>";};
+		AA0000000000000000000017 /* libsqlite3.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; path = usr/lib/libsqlite3.tbd; sourceTree = SDKROOT;};
+		AA000000000000000000000B /* WorkStation.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WorkStation.app; sourceTree = BUILT_PRODUCTS_DIR;};
+		AA000000000000000000000C /* WorkStationTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WorkStationTests.xctest; sourceTree = BUILT_PRODUCTS_DIR;};
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA0000000000000000000011 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000000000000000000020B /* libsqlite3.tbd in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0000000000000000000014 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA0000000000000000000004 /* Main Group */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000006 /* WorkStation */,
+				AA0000000000000000000007 /* WorkStationTests */,
+				AA0000000000000000000016 /* LICENSE */,
+				AA0000000000000000000008 /* Frameworks */,
+				AA0000000000000000000005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000006 /* WorkStation */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000064 /* WorkStationApp.swift */,
+				AA0000000000000000000065 /* AccountBrowser.swift */,
+				AA0000000000000000000066 /* ArchiveView.swift */,
+				AA0000000000000000000067 /* SettingsView.swift */,
+				AA0000000000000000000068 /* Archive.swift */,
+				AA0000000000000000000069 /* Keychain.swift */,
+				AA000000000000000000006A /* LocalFiles.swift */,
+				AA000000000000000000006B /* Models.swift */,
+				AA000000000000000000006C /* StationModel.swift */,
+				AA000000000000000000006D /* Sync.swift */,
+				AA000000000000000000006E /* Transport.swift */,
+			);
+			path = WorkStation;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000007 /* WorkStationTests */ = {
+			isa = PBXGroup;
+			children = (
+				AA00000000000000000000C8 /* PolicyTests.swift */,
+				AA00000000000000000000C9 /* SyncTests.swift */,
+			);
+			path = WorkStationTests;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000008 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000017 /* libsqlite3.tbd */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000000B /* WorkStation.app */,
+				AA000000000000000000000C /* WorkStationTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA0000000000000000000001 /* WorkStation */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA000000000000000000000E /* Build configuration list for PBXNativeTarget "WorkStation" */;
+			buildPhases = (
+				AA0000000000000000000010 /* Sources */,
+				AA0000000000000000000011 /* Frameworks */,
+				AA0000000000000000000012 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = (
+			);
+			name = WorkStation;
+			productName = WorkStation;
+			productReference = AA000000000000000000000B /* WorkStation.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AA0000000000000000000002 /* WorkStationTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA000000000000000000000F /* Build configuration list for PBXNativeTarget "WorkStationTests" */;
+			buildPhases = (
+				AA0000000000000000000013 /* Sources */,
+				AA0000000000000000000014 /* Frameworks */,
+				AA0000000000000000000015 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = (
+				AA000000000000000000000A /* PBXTargetDependency */,
+			);
+			name = WorkStationTests;
+			productName = WorkStationTests;
+			productReference = AA000000000000000000000C /* WorkStationTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA0000000000000000000003 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					AA0000000000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					AA0000000000000000000002 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = AA0000000000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = AA000000000000000000000D /* Build configuration list for PBXProject "WorkStation" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = ("zh-Hans", en, Base);
+			mainGroup = AA0000000000000000000004 /* Main Group */;
+			productRefGroup = AA0000000000000000000005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA0000000000000000000001 /* WorkStation */,
+				AA0000000000000000000002 /* WorkStationTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA0000000000000000000012 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000000000000000000020A /* LICENSE in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0000000000000000000015 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA0000000000000000000010 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000000000000000000258 /* WorkStationApp.swift in Sources */,
+				AA0000000000000000000259 /* AccountBrowser.swift in Sources */,
+				AA000000000000000000025A /* ArchiveView.swift in Sources */,
+				AA000000000000000000025B /* SettingsView.swift in Sources */,
+				AA000000000000000000025C /* Archive.swift in Sources */,
+				AA000000000000000000025D /* Keychain.swift in Sources */,
+				AA000000000000000000025E /* LocalFiles.swift in Sources */,
+				AA000000000000000000025F /* Models.swift in Sources */,
+				AA0000000000000000000260 /* StationModel.swift in Sources */,
+				AA0000000000000000000261 /* Sync.swift in Sources */,
+				AA0000000000000000000262 /* Transport.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0000000000000000000013 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA00000000000000000002BC /* PolicyTests.swift in Sources */,
+				AA00000000000000000002BD /* SyncTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AA000000000000000000000A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AA0000000000000000000001 /* WorkStation */;
+			targetProxy = AA0000000000000000000009 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		AA000000000000000000001A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AA000000000000000000001B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		AA000000000000000000001C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "X# - WorkStation";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "连接你指定的局域网桌面目录以配对和手动同步存档。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.xsharp.workstation;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		AA000000000000000000001D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "X# - WorkStation";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "连接你指定的局域网桌面目录以配对和手动同步存档。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.xsharp.workstation;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		AA000000000000000000001E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks");
+				PRODUCT_BUNDLE_IDENTIFIER = app.xsharp.workstation.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WorkStation.app/WorkStation";
+			};
+			name = Debug;
+		};
+		AA000000000000000000001F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks");
+				PRODUCT_BUNDLE_IDENTIFIER = app.xsharp.workstation.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WorkStation.app/WorkStation";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA000000000000000000000D /* Build configuration list for PBXProject "WorkStation" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA000000000000000000001A /* Debug */,
+				AA000000000000000000001B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA000000000000000000000E /* Build configuration list for PBXNativeTarget "WorkStation" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA000000000000000000001C /* Debug */,
+				AA000000000000000000001D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA000000000000000000000F /* Build configuration list for PBXNativeTarget "WorkStationTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA000000000000000000001E /* Debug */,
+				AA000000000000000000001F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AA0000000000000000000003 /* Project object */;
+}
